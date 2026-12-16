@@ -35,7 +35,7 @@ flowchart TD
 
 ## 2. Resetting Your Lock PIN (Forgot PIN Recovery)
 
-- **Parent Mode**: Tap **Forgot PIN** on the PIN screen to recover via your **Authenticator Code** (6-digit code) and set a new PIN—your new PIN **automatically syncs to your linked child devices**.
+- **Parent Mode**: Tap **Forgot PIN** on the PIN screen (or use your **built-in Authenticator** shown in Parent Profile when a child is linked—no external app or key saving needed) to reset your PIN. Your new PIN **automatically syncs to your linked child devices**.
 - **Self Mode**: Tap **Forgot PIN** and verify with your phone's own **device screen lock or biometrics** (fingerprint / face unlock) to reset your PIN right away.
 
 ---

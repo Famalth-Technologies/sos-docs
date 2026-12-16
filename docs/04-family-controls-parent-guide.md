@@ -90,10 +90,11 @@ You can configure it in two ways:
 
 ---
 
-## 5. Authenticator Temporary Code & Forgot PIN Recovery
+## 5. Built-In Authenticator Temporary Code & Forgot PIN Recovery
 
-- **6-Digit Temporary Code (Works Offline on Android & Windows)**:
-  If you are away from your child and they need temporary access without you giving away your permanent Parent PIN, open **Authenticator Code** in your Parent Profile. Read them the **6-digit temporary code** (it refreshes every 30 seconds). They can enter it on their **Android phone or Windows PC—even offline**—and it expires right after.
+- **Built-In 6-Digit Temporary Code (Shown Only When a Child Is Linked)**:
+  Famalth ONE includes a **built-in Authenticator**—you do **not** need any external authenticator app or to save any key. The **Authenticator Code** card automatically appears in your **Parent Profile** once at least one Child device (Android or Windows) is linked (it stays hidden when no child is linked).
+  If you are away from your child and they need temporary access without you giving away your permanent Parent PIN, open **Authenticator Code** in your Parent Profile and read them the **6-digit temporary code** (it refreshes every 30 seconds). They can enter it on their **Android phone or Windows PC—even offline**—and it expires right after.
 - **Forgot Parent PIN Recovery (With Automatic Child Sync)**:
   If you forget your Parent PIN in **Parent Mode**, tap **Forgot PIN** on the PIN screen to recover and set a new PIN. Your newly reset Parent PIN **automatically syncs to your linked child devices**.
 

@@ -48,11 +48,11 @@ To install safely:
 
 ## 2. Setting Up the Owner (Parent) App From Scratch
 
-Follow these 6 steps on the main Owner/Parent Android phone:
+Follow these 5 steps on the main Owner/Parent Android phone:
 
 ```mermaid
 flowchart LR
-    S1["1. Pick Parent Mode"] --> S2["2. Grant Permissions"] --> S3["3. Set 4-Digit Owner PIN"] --> S4["4. Save Authenticator Key"] --> S5["5. Add Emergency Contacts"] --> S6["6. Link Child Devices"]
+    S1["1. Pick Parent Mode"] --> S2["2. Grant Permissions"] --> S3["3. Set Owner PIN (4-20 chars)"] --> S4["4. Add Emergency Contacts"] --> S5["5. Link Child Devices"]
 ```
 
 1. **Choose Parent Mode**: On first launch, tap **Parent Device** and set your **Parent PIN (4–20 characters)** right away when prompted.
@@ -60,12 +60,11 @@ flowchart LR
 3. **Manage Your Owner PIN & Biometrics**:
    - Open **Profile** -> **App Lock / Security** anytime to update your **4–20 character PIN**.
    - Optionally turn on **Fingerprint / Face Unlock**.
-4. **Save Your Authenticator Recovery Key**:
-   - On **Profile**, open the **Authenticator Code** card and save the key in an authenticator app (so you can recover access if you ever forget your PIN).
-5. **Add Emergency Contacts**:
+4. **Add Emergency Contacts**:
    - Open **Self Safety** -> **Manage Contacts** and add trusted family members or friends.
-6. **Link Child Phones or Windows PCs**:
+5. **Link Child Phones or Windows PCs**:
    - On **Home**, tap **Add Device** / **Link Child Device** (you can also share the **Famalth ONE download link** right from the linking screen) and scan the QR code (or type the short device code) from each child's Android phone or Windows PC.
+   - Once a child device is linked, your **built-in Authenticator** card automatically appears on the **Profile** tab (no external authenticator app or key saving is needed; it only shows when a child is linked).
 
 ---
 
