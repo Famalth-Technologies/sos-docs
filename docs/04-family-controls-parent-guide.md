@@ -56,8 +56,9 @@ Select any child device on your **Parent Home** tab:
 
 ## 3. Whole-Device Screen Time, Bedtime, App Limits, and Blocked App Matrix
 
-### Set Whole-Device Screen Time & Check Usage Status
+### Set Whole-Device Screen Time, Top 5 Category Usage & Status
 - Tap **Set Screen Time** or **Update screen time** to set a **whole-device daily screen-time limit**.
+- View **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) with progress bars across both Android and Windows—tap any category to open **Category Control** and manage limits or blocks for apps in that group.
 - View **Top App Uses**, **Hourly Screen-Time Charts**, **30-Day Usage History**, and tap the **Report** icon in the top bar for **device-specific reports**.
 - Open **Blocked App Matrix / App Rules** to see every installed app and set:
   - **Always Block**

@@ -52,7 +52,7 @@ When you open the Windows installer:
 ## 3. What You Can Control on Windows
 
 From your **Android Parent Phone** (selecting the Windows PC) or locally with the **Parent PIN**:
-- **Top Daily Screen Time Banner**: Shows a live progress bar at the top of the Windows app.
+- **Top Daily Screen Time Banner & Top 5 Categories**: Shows a live progress bar at the top of the Windows app along with **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) so you can see where PC time goes at a glance and open **Category Control**.
 - **Windows Child View, Chat FAB & AppBar Report Icon**: Children on Windows see their screen time, active rules, a **Report** button in the top bar for device-specific reports, and a **Chat** button to message their parent.
 - **Screen Time (Last 30 Days) & Daily App Activity**: View daily and 30-day PC usage charts in hours.
 - **App Activity & Limits**: Search any Windows app and set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**.
