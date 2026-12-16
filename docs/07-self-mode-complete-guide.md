@@ -29,7 +29,8 @@ flowchart TD
 
 1. On first launch, choose **Self Mode** (or switch later via **Profile -> Switch app mode -> Self Mode**).
 2. Set your **PIN (4–20 characters)** in **Profile -> Security / App Lock** so no one else can change your settings, turn off your self-limits, or uninstall Famalth ONE.
-3. Your Self Mode data stays completely isolated in its own private local database.
+3. **Forgot PIN in Self Mode**: If you forget your PIN in Self Mode, tap **Forgot PIN** and verify using your phone's own **device screen lock or biometrics** (fingerprint or face unlock) to reset your PIN immediately.
+4. Your Self Mode data stays completely isolated in its own private local database.
 
 ---
 

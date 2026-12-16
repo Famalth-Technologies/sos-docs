@@ -27,16 +27,16 @@ flowchart TD
 
 1. Open **Profile / Settings** -> **Backup & Restore**.
 2. Tap **Link Google Account** and sign in with your Gmail / Google account.
-3. **Set Backup Schedule / Auto-Backup**: Turn on **Auto-Backup to Google Drive** so encrypted backups run automatically in the background.
+3. **Set Backup Schedule / Auto-Backup**: Turn on **Auto-Backup to Google Drive** and pick your schedule (including a **15-minute** option for quick syncing) so encrypted backups run automatically in the background.
 4. **Uploaded Media Save to Google Drive**: Turn this on if you want emergency photos or recorded media safely backed up to your private Google Drive.
-5. **Restore on a New Phone**: Sign in with the same Google account on a new phone and tap **Restore**.
+5. **Restore on a New Phone**: Sign in with the same Google account on a new phone and tap **Restore** to bring back your contacts, medicines, settings, and step baselines.
 
 ---
 
-## 2. Resetting Your Lock PIN (Authenticator Recovery)
+## 2. Resetting Your Lock PIN (Forgot PIN Recovery)
 
-1. In **Profile**, save your **Authenticator Code** key in an authenticator app beforehand.
-2. If you forget your **Lock / Parent PIN (4–20 characters)**, tap **Recover with Authenticator** on the PIN screen, enter the **6-digit temporary code**, and set a new PIN.
+- **Parent Mode**: Tap **Forgot PIN** on the PIN screen to recover via your **Authenticator Code** (6-digit code) and set a new PIN—your new PIN **automatically syncs to your linked child devices**.
+- **Self Mode**: Tap **Forgot PIN** and verify with your phone's own **device screen lock or biometrics** (fingerprint / face unlock) to reset your PIN right away.
 
 ---
 

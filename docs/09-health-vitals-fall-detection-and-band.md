@@ -48,7 +48,7 @@ Open any card on the Health Dashboard (or tap the **+** button) to add:
 - **Heart Rate & HRV / SpO2 / Body Temperature**: Log readings or view synced trends.
 - **Metabolic & Fitness / Live Exercise**: Track workouts, pace, and calories burned.
 - **Weight**: Track weight changes over weeks and months.
-- **Cycle Tracking & Health Reminders**: Log period start/end dates, view fertile/ovulation windows, and turn on monthly cycle or daily hydration/health reminders.
+- **Cycle Tracking & Health Reminders**: Log period start/end dates, view fertile/ovulation windows, and turn on monthly cycle or **multi-day health reminders** (such as daily hydration or check-in reminders across your chosen days of the week).
 
 ---
 

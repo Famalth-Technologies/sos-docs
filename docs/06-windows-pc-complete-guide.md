@@ -58,7 +58,7 @@ From your **Android Parent Phone** (selecting the Windows PC) or locally with th
 - **App Activity & Limits**: Search any Windows app and set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**.
 - **Windows Scheduled Downtime (Bedtime) & App Kill Switch**: Turn on **Enable daily downtime** with a **Start time** and **End time**, and attach an **App Kill Switch** to lock selected PC apps during downtime or when limits are reached (works in both Parent–Child and Self modes).
 - **Lock Windows Device**: Lock the Windows PC remotely from your Android Parent phone.
-- **+15 Min / +5 Min Extension & Authenticator Code**: Grant 15 or 5 extra minutes remotely or unlock temporarily using a 6-digit Authenticator code.
+- **+15 Min / +5 Min Extension & Offline 6-Digit Authenticator Code**: Grant 15 or 5 extra minutes remotely, or unlock temporarily using the **6-digit Authenticator code**—which works **even when the Windows PC is offline** (Authenticator cards are shown across both Windows and Android).
 - **Website Rules & Install Audit**: Block unsafe websites and audit newly installed PC programs.
 - **Remote Location**: Request the Windows PC's location from the Android Parent phone *(requires **Location services** and **Allow desktop apps to access location** turned ON in Windows Settings)*.
 - **Manage Linked Windows Devices**: Set a PC as **Primary Child**, **Unlink from Windows PC**, or **Remove saved link**.

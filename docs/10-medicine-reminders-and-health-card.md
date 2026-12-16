@@ -31,10 +31,11 @@ flowchart TD
 
 1. Open **My Medications** and tap **Add medicine**.
 2. Tap **Scan** to read a medicine strip with your camera, or type the **Name**, **Form** (Pill, Syrup, etc.), **Dose**, **Reminder Times**, and **Current Stock**.
-3. **What Each Button Means**:
-   - **Take**: Confirms you took the medicine and automatically subtracts that dose from your remaining stock (**Inventory Update**).
+3. **What Each Button Means (Works Offline & Dismisses Immediately)**:
+   - **Take**: Confirms you took the medicine, automatically subtracts that dose from your remaining stock (**Inventory Update**), and works reliably even offline.
    - **Snooze**: Delays the alarm briefly so it rings again in a few minutes if you are busy.
    - **Skip**: Marks this dose as skipped for today without subtracting from your pill stock.
+   - Each medicine alarm has its own separate notification so multiple reminders never overwrite each other, and tapping any button closes the notification right away.
 4. **Low-Stock Refill Alerts**: Before your pills finish, Famalth ONE reminds you to buy a refill and keeps a **Refill History**.
 5. **Caregiver Alerts**: If an important dose is missed or ignored, your linked Parent or caregiver receives an alert so they can check on you.
 6. **PDF Report**: Export your medicine schedule and history as a PDF for your doctor.
