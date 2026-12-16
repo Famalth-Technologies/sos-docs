@@ -1,0 +1,71 @@
+---
+title: "Windows PC Complete Guide (Install, Pairing, Controls, and Uninstall Protection)"
+slug: "windows-pc-complete-guide"
+category: "Windows PC"
+order: 6
+summary: "Complete guide for Famalth ONE on Windows: handling Unverified Publisher, pairing with Android Parent, linking multiple PCs, screen time, app blocking, and uninstall password."
+---
+
+# Windows PC Complete Guide
+
+**Famalth ONE for Windows** brings screen-time limits, app blocking, bedtime schedules, website rules, and uninstall protection to Windows computers.
+
+---
+
+## Visual Guide: How Android and Windows Work Together
+
+```mermaid
+flowchart TD
+    AP["Android Parent Phone"] -->|"Controls"| AC1["Child Android Phone(s)"]
+    AP -->|"Controls"| WC1["Child Windows PC 1"]
+    AP -->|"Controls"| WC2["Child Windows PC 2"]
+
+    WC1 -->|"Syncs Usage & Alerts"| AP
+    WS["Windows Standalone (Local PIN)"] -->|"Self-Control / Local Rules"| WC1
+```
+
+*Note on Platform Roles: Your **Android Parent Phone** is the main controller that can manage multiple Android phones and multiple Windows PCs. On Windows, you can link the PC as a monitored device to an Android Parent—or use it standalone with a local Parent PIN for personal self-discipline.*
+
+---
+
+## 1. Installing on Windows (Handling "Unverified Publisher")
+
+When you open the Windows installer:
+1. If Windows shows a blue box saying **"Windows protected your PC"** (*Unknown / Unverified Publisher*):
+   - Click **More info**.
+   - Click **Run anyway**.
+2. Click **Yes** if Windows asks for permission to install.
+3. The installer automatically checks and installs required Windows components (including Visual C++ runtime fallback if needed) and launches **Famalth ONE**.
+
+---
+
+## 2. Pairing Your Windows PC to Your Android Parent Phone
+
+1. Open **Famalth ONE** on the Windows PC.
+2. Click **Pair with Parent** to show the QR code.
+3. On your **Android Parent Phone**, tap **Add Device** and scan the QR code on the computer screen.
+4. Your Windows PC immediately confirms the link and appears in your Android Parent Home dashboard!
+5. You can repeat this on **multiple Windows PCs** in your home—each PC tracks its own usage and rules separately.
+
+---
+
+## 3. What You Can Control on Windows
+
+From your **Android Parent Phone** (selecting the Windows PC) or locally with the **Parent PIN**:
+- **Top Daily Screen Time Banner**: Shows a live progress bar at the top of the Windows app.
+- **Windows Child View, Chat FAB & AppBar Report Icon**: Children on Windows see their screen time, active rules, a **Report** button in the top bar for device-specific reports, and a **Chat** button to message their parent.
+- **Screen Time (Last 30 Days) & Daily App Activity**: View daily and 30-day PC usage charts in hours.
+- **App Activity & Limits**: Search any Windows app and set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**.
+- **Windows Scheduled Downtime (Bedtime) & App Kill Switch**: Turn on **Enable daily downtime** with a **Start time** and **End time**, and attach an **App Kill Switch** to lock selected PC apps during downtime or when limits are reached (works in both Parent–Child and Self modes).
+- **Lock Windows Device**: Lock the Windows PC remotely from your Android Parent phone.
+- **+15 Min / +5 Min Extension & Authenticator Code**: Grant 15 or 5 extra minutes remotely or unlock temporarily using a 6-digit Authenticator code.
+- **Website Rules & Install Audit**: Block unsafe websites and audit newly installed PC programs.
+- **Remote Location**: Request the Windows PC's location from the Android Parent phone *(requires **Location services** and **Allow desktop apps to access location** turned ON in Windows Settings)*.
+- **Manage Linked Windows Devices**: Set a PC as **Primary Child**, **Unlink from Windows PC**, or **Remove saved link**.
+
+---
+
+## 4. Windows Uninstall Password / PIN Protection (Works Offline Too)
+
+- If someone tries to uninstall or close **Famalth ONE** on Windows without permission, a **Windows Uninstall PIN Dialog** pops up.
+- Only someone who knows the **Parent PIN (4–20 characters)** (or temporary 6-digit Authenticator code) can approve the uninstall—and the PIN check works **even when the Windows PC is offline**.
