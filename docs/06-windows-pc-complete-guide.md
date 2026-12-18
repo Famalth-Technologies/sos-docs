@@ -55,7 +55,7 @@ From your **Android Parent Phone** (selecting the Windows PC) or locally with th
 - **Top Daily Screen Time Banner & Top 5 Categories**: Shows a live progress bar at the top of the Windows app along with **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) in a **2-column Windows layout**, unified app cards, live category toggle refresh, and live **Online/Offline status**.
 - **Windows Child View & AppBar Report Icon**: Children on Windows see their screen time, active rules, and a **Report** button in the top bar for device-specific reports.
 - **Screen Time (Last 30 Days) & Daily App Activity**: View daily and 30-day PC usage charts in hours.
-- **App Activity & Limits**: Search any Windows app and set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**.
+- **App Activity, Limits & Essential Toggle**: Search any Windows app, set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**, and **toggle Essential ON/OFF** so chosen must-have programs stay accessible during downtime or pauses.
 - **Windows Scheduled Downtime (Bedtime) & App Kill Switch**: Turn on **Enable daily downtime** with a **Start time** and **End time**, and attach an **App Kill Switch** to lock selected PC apps during downtime or when limits are reached (works in both Parent–Child and Self modes).
 - **Lock Windows Device**: Lock the Windows PC remotely from your Android Parent phone.
 - **+15 Min / +5 Min Extension & Offline 6-Digit Authenticator Code**: Grant 15 or 5 extra minutes remotely, or unlock temporarily using the **6-digit Authenticator code**—which works **even when the Windows PC is offline** (Authenticator cards are shown across both Windows and Android).

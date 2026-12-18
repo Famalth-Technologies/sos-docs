@@ -48,7 +48,7 @@ Select any child device on your **Parent Home** tab:
 
 - **Lock Child Phone**: Immediately locks the entire phone screen until you unlock it or enter your Parent PIN.
 - **Pause Apps**: Blocks distracting apps (games, social media, YouTube) immediately for study or dinner time.
-  - **Essential Apps Never Blocked**: During Pause Mode and Bedtime, essential communication apps (**Phone Calls, Messages, Contacts**) as well as **Settings, File Manager (off by default), and Camera** stay accessible for everyday and emergency use.
+  - **User-Configurable Essential Apps**: During Pause Mode and Bedtime, essential apps stay accessible so your child can always reach you or use must-have tools. By default, **Phone Calls, Messages, Contacts** (and WhatsApp on Windows) are Essential—and you can **mark or unmark any eligible app as Essential** right from App Controls / Category Control on both Android and Windows. **Settings, File Manager (off by default), and Camera** also stay accessible.
 - **Temporary Unlock (+15 min / +5 min)**: Need to give your child a short break? Grant a **15-minute** or **5-minute** unlock window without changing their permanent daily limit.
 - **Request Child Location on Demand**: Tap **Locate / Request Location** to fetch the child's fresh GPS position right away.
 
@@ -87,7 +87,7 @@ You can configure it in two ways:
 | **3. When the app's daily limit is reached** | Once the app's daily minutes run out, it locks until local midnight. |
 | **4. When the device's daily screen-time limit is reached** | Once the whole device's daily limit is reached, selected apps lock until local midnight. |
 
-*Safety Guard: Essential communication apps (Phone, Messages, Contacts, WhatsApp on Windows), Famalth ONE itself, and system launchers cannot be added to a Kill Switch so emergency communication always stays open.*
+*Safety Guard: Apps marked as **Essential** (which you can customize per app), Famalth ONE itself, and system launchers cannot be added to a Kill Switch so emergency and must-have communication stays open.*
 
 ---
 

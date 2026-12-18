@@ -37,7 +37,7 @@ flowchart TD
 ## 2. Self-Discipline, Kill Switches & Uninstall Protection
 
 Even without a Parent device, you can protect your own focus on **Android and Windows**:
-- **App Limits & Schedules**: Set daily time limits on social media or games so you don't overspend time.
+- **App Limits, Schedules & Essential Apps**: Set daily time limits on social media or games so you don't overspend time, and **mark or unmark apps as Essential** so must-have tools stay available during pauses or downtime.
 - **Self Mode App Kill Switches**: Attach a Kill Switch to distracting apps (with schedule sync across Bedtime/Downtime and daily limits) so you cannot bypass your own rules.
 - **Famalth ONE Uninstall Protection**: Attempting to uninstall Famalth ONE in Self Mode prompts for your PIN so you cannot impulsively remove your own focus locks.
 - **Website Blocker**: Block distracting or unsafe domains directly on your phone.
