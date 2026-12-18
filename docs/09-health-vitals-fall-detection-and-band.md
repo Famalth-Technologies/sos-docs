@@ -1,14 +1,14 @@
 ---
-title: "Health Dashboard, Vitals, Customization, Fall Detection, and Famalth Band"
+title: "Health Dashboard, Vitals, Customization, and Fall Detection"
 slug: "health-vitals-fall-detection-and-band"
 category: "Health and Wellness"
 order: 9
-summary: "How to customize your Health Dashboard, check your Health Score, enable/disable Health Section, track Steps, Water, Sleep, Nutrition, BP, Glucose, Heart, Weight, Cycle, Fall Sensitivity, and Famalth Band."
+summary: "How to customize your Health Dashboard, check your Health Score, enable/disable Health Section, track Steps, Water, Sleep, Nutrition, BP, Glucose, Heart, Weight, Cycle, and Fall Sensitivity."
 ---
 
-# Health Dashboard, Vitals, Customization, Fall Detection, and Famalth Band
+# Health Dashboard, Vitals, Customization, and Fall Detection
 
-Your **Health Dashboard** brings together everyday fitness, vital signs, women's cycle tracking, automatic fall detection, and wearable syncing in one simple place.
+Your **Health Dashboard** brings together everyday fitness, vital signs, women's cycle tracking, and automatic fall detection in one simple place on your phone.
 
 ---
 
@@ -16,9 +16,9 @@ Your **Health Dashboard** brings together everyday fitness, vital signs, women's
 
 ```mermaid
 flowchart TD
-    H["Health Dashboard & Health Score"] --> A["Auto-Recorded (Steps, Sleep, Band HR)"]
+    H["Health Dashboard & Health Score"] --> A["Auto-Recorded (Steps & Sleep)"]
     H --> M["Quick Logs (Water, Food, Weight, BP, Glucose)"]
-    H --> C["Cycle Tracking & Reminders"]
+    H --> C["Cycle Tracking & Multi-Day Reminders"]
     H --> F["24/7 Fall Detection (Adjustable Sensitivity)"]
 ```
 
@@ -35,9 +35,8 @@ flowchart TD
 ## 2. Auto-Recorded vs Manual Health Entries
 
 ### What Gets Auto-Recorded
-- **Steps & Daily Activity**: Counted automatically as you carry your phone (or wear your Famalth Band).
+- **Steps & Daily Activity**: Counted automatically as you carry your phone.
 - **Automatic Sleep**: Detected automatically when your phone stays still and screen-off overnight (plus manual sleep logging anytime).
-- **Famalth Band / Wearable Data**: Syncs heart rate and steps automatically over Bluetooth.
 
 ### What You Can Log in Seconds
 Open any card on the Health Dashboard (or tap the **+** button) to add:
@@ -62,11 +61,3 @@ Open any card on the Health Dashboard (or tap the **+** button) to add:
    - **Low Sensitivity**: Best for sports or active movement to avoid false alarms.
 4. When a fall is detected, a loud pre-alert countdown appears. Tap **I'm OK** to cancel; if unanswered, an **SOS Alert** is sent automatically with your location.
 5. View past events in **Fall Logs**.
-
----
-
-## 4. Connecting Your Famalth Band (BLE)
-
-1. Turn on **Bluetooth** and **Nearby Devices** permission.
-2. Open **Health** -> **Famalth Band** and pair your band.
-3. Your band syncs health metrics and can trigger SOS alerts from your wrist.

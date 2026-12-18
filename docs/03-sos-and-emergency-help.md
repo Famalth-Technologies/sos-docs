@@ -20,7 +20,7 @@ flowchart TD
     T2["Voice Alert Keyword"] --> C
     T3["Fall Detection (No Reply)"] --> C
     T4["Safety Check Timer Expired"] --> C
-    T5["Famalth Band / BLE SOS"] --> C
+    T5["Offline BLE SOS"] --> C
 
     C -->|"Tap Cancel"| X["Cancelled Safely"]
     C -->|"Timer Ends"| A["SOS Core Services Fire"]

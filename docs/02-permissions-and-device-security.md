@@ -23,7 +23,7 @@ flowchart TD
     R --> R2["Body Sensors, Physical Activity, Battery Optimization"]
     R --> R3["Camera, Microphone, Display Over Apps, Usage Access"]
 
-    O --> O1["Nearby Devices (for BLE / Famalth Band)"]
+    O --> O1["Nearby Devices (for Offline BLE SOS)"]
     O --> O2["Accessibility Service (for Power-Off Lock & Volume SOS)"]
     O --> O3["Device Admin / Device Owner (for Child Anti-Uninstall)"]
 ```
@@ -42,7 +42,7 @@ flowchart TD
 | **SMS** | **Required** | Sends emergency SOS text messages with your map location even when mobile internet is slow or off. |
 | **Camera** | **Required** | Captures emergency photo/video evidence, scans QR codes to link devices, and scans medicine labels. |
 | **Microphone** | **Required** | Records emergency audio clips and powers Live Voice AI and Voice-Activated SOS. |
-| **Nearby Devices** | **Optional** | Connects your phone to nearby SOS devices and the **Famalth Band** via Bluetooth. |
+| **Nearby Devices** | **Optional** | Connects your phone to nearby SOS devices via Bluetooth for offline SOS alerts. |
 | **Battery Optimization (Unrestricted)** | **Required** | Stops Android from putting Famalth ONE to sleep in the background so SOS, Fall Detection, and Child rules never stop working. |
 | **Display Over Other Apps** | **Required** | Allows Famalth ONE to show the SOS overlay or the lock screen immediately when a blocked app is opened on a Child phone. |
 | **App Usage Access** | **Required** (Family/Child) | Counts daily screen time per app and detects which app is open so daily limits and blocks work accurately. |

@@ -58,7 +58,7 @@ Select any child device on your **Parent Home** tab:
 
 ### Set Whole-Device Screen Time, Top 5 Category Usage & Status
 - Tap **Set Screen Time** or **Update screen time** to set a **whole-device daily screen-time limit**.
-- View **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) with progress bars across both Android and Windows—tap any category to open **Category Control** and manage limits or blocks for apps in that group.
+- View **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) with progress bars across both Android and Windows—tap any category to open **Category Control**, toggle rules with **live refresh**, and view **unified app cards** alongside live **Online/Offline status**.
 - View **Top App Uses**, **Hourly Screen-Time Charts**, **30-Day Usage History**, and tap the **Report** icon in the top bar for **device-specific reports**.
 - Open **Blocked App Matrix / App Rules** to see every installed app and set:
   - **Always Block**
@@ -101,10 +101,10 @@ You can configure it in two ways:
 
 ---
 
-## 6. Security Locks, Child Health, Medicine, Travel Alerts, and Family Chat
+## 6. Security Locks, Child Health, Medicine, Travel Alerts & Upcoming Features
 
 - **Security Locks**: Turn on **Uninstall Protection** (protects Famalth ONE and Play Store across OEM installers without false prompts on other apps), **Power-Off Lock**, **Location Lock**, and **Install Approval** (with a toggle for Settings/File Manager protection).
 - **Draw Safe Zones for Child**: Create Home/School zones and get instant entry/exit alerts.
 - **Child Alerts & Reports**: Linked parents automatically receive **SOS**, **Medicine**, and **Travel Info** alerts from their child, plus major-event notifications.
-- **Family Chat**: Use the **Family Chat** button / Chat FAB to message your child directly.
 - **Check DNS Summary & Reports**: See which websites your child visited or tried to open when blocked, and manage **Website Rules**.
+- **Family Chat (Upcoming Feature)**: Direct parent-child messaging is an upcoming feature not currently active.

@@ -27,9 +27,9 @@ flowchart TD
 
 1. Open **Profile / Settings** -> **Backup & Restore**.
 2. Tap **Link Google Account** and sign in with your Gmail / Google account.
-3. **Set Backup Schedule / Auto-Backup**: Turn on **Auto-Backup to Google Drive** and pick your backup schedule so encrypted backups run automatically in the background.
+3. **Set Backup Schedule / Auto-Backup**: Turn on **Auto-Backup to Google Drive** and pick your backup schedule so encrypted backups run automatically in the background (with a status notification when background backup finishes).
 4. **Uploaded Media Save to Google Drive**: Turn this on if you want emergency photos or recorded media safely backed up to your private Google Drive.
-5. **Restore on a New Phone**: Sign in with the same Google account on a new phone and tap **Restore** to bring back your contacts, medicines, settings, and step baselines.
+5. **Restore on a New Phone**: Sign in once with the same Google account on a new phone and tap **Restore** to bring back your contacts, medicines, settings, and step baselines—you will see a **Restore Completion** dialog once everything finishes.
 
 ---
 
