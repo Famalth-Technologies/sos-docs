@@ -44,8 +44,7 @@ flowchart TD
 
 ### Adding Local Emergency Services Contact
 1. Open **Local Emergency** (or **Emergency Contacts**).
-2. Famalth ONE automatically loads Police, Ambulance, and Fire numbers for your country.
-3. You can also add custom local emergency numbers (such as your society guard, family doctor, or local clinic).
+2. Add the local emergency numbers you want to keep handy (such as local Police, Ambulance, Fire, society security, or family doctor)—they are **not** loaded automatically, so you can save the exact numbers for your area.
 
 ### Set Max Contacts to Alert
 - In **Emergency Settings**, choose the **Maximum Contacts to Alert** (for example, top 3 or top 5 contacts) so SMS and call alerts go out cleanly without carrier delays.
