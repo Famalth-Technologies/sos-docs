@@ -56,4 +56,4 @@ flowchart LR
    - A parent can grant a **+15 min** or **+5 min** temporary unlock from their Parent phone, **or**
    - Enter the **Parent PIN (4–20 characters)** (unless a strict **Kill Switch** is active on that app), **or**
    - Enter the **6-digit temporary Authenticator code** given by the parent.
-4. **AI Assistant**: The child can tap the **AI Assistant** button for help. *(Note: **Family Chat** is an upcoming feature and is not currently active).*
+4. **AI Assistant**: The child can tap the **AI Assistant** button for help.

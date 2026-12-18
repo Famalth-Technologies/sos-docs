@@ -53,7 +53,7 @@ When you open the Windows installer:
 
 From your **Android Parent Phone** (selecting the Windows PC) or locally with the **Parent PIN**:
 - **Top Daily Screen Time Banner & Top 5 Categories**: Shows a live progress bar at the top of the Windows app along with **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) in a **2-column Windows layout**, unified app cards, live category toggle refresh, and live **Online/Offline status**.
-- **Windows Child View & AppBar Report Icon**: Children on Windows see their screen time, active rules, and a **Report** button in the top bar for device-specific reports. *(Note: **Family Chat** is an upcoming feature and is not currently active).*
+- **Windows Child View & AppBar Report Icon**: Children on Windows see their screen time, active rules, and a **Report** button in the top bar for device-specific reports.
 - **Screen Time (Last 30 Days) & Daily App Activity**: View daily and 30-day PC usage charts in hours.
 - **App Activity & Limits**: Search any Windows app and set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**.
 - **Windows Scheduled Downtime (Bedtime) & App Kill Switch**: Turn on **Enable daily downtime** with a **Start time** and **End time**, and attach an **App Kill Switch** to lock selected PC apps during downtime or when limits are reached (works in both Parent–Child and Self modes).
