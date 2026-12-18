@@ -40,14 +40,16 @@ flowchart TD
 
 ### What You Can Log in Seconds
 Open any card on the Health Dashboard (or tap the **+** button) to add:
-- **Water**: Tap glasses/ml drunk today.
-- **Nutrition / Food**: Log meals and calories.
+- **Activities & Steps (`Activity Steps (km)`)**: Track daily steps, distance, and activities.
+- **Water**: Log daily water intake against your daily goal.
+- **Food (Nutrition)**: Log meals and daily calorie targets.
+- **Sleep**: View automatic screen-off sleep tracking or log sleep sessions manually.
 - **Blood Pressure (BP)**: Enter systolic/diastolic readings.
-- **Blood Glucose (Sugar)**: Log fasting or post-meal blood sugar.
-- **Heart Rate & HRV / SpO2 / Body Temperature**: Log readings or view synced trends.
-- **Metabolic & Fitness / Live Exercise**: Track workouts, pace, and calories burned.
-- **Weight**: Track weight changes over weeks and months.
-- **Cycle Tracking & Health Reminders**: Log period start/end dates, view fertile/ovulation windows, and turn on monthly cycle or **multi-day health reminders** (such as daily hydration or check-in reminders across your chosen days of the week).
+- **Blood Glucose (Sugar)**: Log blood glucose readings with target ranges and 7-day averages.
+- **Weight**: Track weight changes and target weight over time.
+- **Cycle Tracking**: Log period start/end dates and view fertility/ovulation windows.
+- **Health Reminders**: Set multi-day health reminders across your chosen days of the week.
+- **Top Apps**: View your top app usage directly inside the dashboard.
 
 ---
 
