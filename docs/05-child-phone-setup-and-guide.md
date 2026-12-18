@@ -51,7 +51,7 @@ flowchart LR
 ## 3. When an App Is Blocked or Time Runs Out
 
 1. A clean lock card appears saying the app is blocked or its daily time limit is reached.
-2. **Essential & Everyday Apps Stay Open**: Even during **Pause Mode** or **Bedtime**, the child can still use **Phone Calls, Messages, and Contacts** and press **SOS**. **Settings, File Manager, and Camera** also stay accessible by default (unless a parent explicitly locks them).
+2. **Essential & Everyday Apps Stay Open**: Even during **Pause Mode** or **Bedtime**, apps marked as **Essential** (by default **Phone Calls, Messages, and Contacts**, plus any app your parent marks as Essential) and **SOS** remain open. **Settings, File Manager, and Camera** also stay accessible by default (unless a parent explicitly locks them).
 3. **Need More Time?**:
    - A parent can grant a **+15 min** or **+5 min** temporary unlock from their Parent phone, **or**
    - Enter the **Parent PIN (4–20 characters)** (unless a strict **Kill Switch** is active on that app), **or**
