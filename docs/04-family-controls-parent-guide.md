@@ -37,7 +37,7 @@ flowchart TD
    - An **Android Child Phone** (*Profile -> Link to Parent*), **or**
    - A **Windows PC** (*Pair with Parent*).
 3. Repeat this for as many Android phones and Windows PCs as you have in your family. Each device keeps its own separate rules, charts, and device-specific reports.
-4. **Parent PIN Required**: Linking/unlinking devices and changing security locks always require your **Parent PIN (4–20 characters)**.
+4. **Parent PIN Required & Device Unlink**: Linking or unlinking devices (via **Unlink** / **Remove saved link** options) and changing security locks always require your **Parent PIN (4–20 characters)**. All parent-child relay commands use **end-to-end encryption**.
 5. **Sync Parent PIN to Child**: When a child links (or if you change your Parent PIN), tap **Push / Sync Parent PIN** so the child's phone accepts your PIN even offline.
 
 ---
@@ -58,7 +58,7 @@ Select any child device on your **Parent Home** tab:
 
 ### Set Whole-Device Screen Time, Top 5 Category Usage & Status
 - Tap **Set Screen Time** or **Update screen time** to set a **whole-device daily screen-time limit**.
-- View **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) with progress bars across both Android and Windows—tap any category to open **Category Control**, toggle rules with **live refresh**, and view **unified app cards** alongside live **Online/Offline status**.
+- View **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) with progress bars across both Android and Windows—use **Category and Windows filter chips** to narrow down apps, tap any category to open **Category Control**, and use the action button on app cards to toggle rules, Kill Switch, or Essential status with **realtime refresh** alongside live **Online/Offline status**.
 - View **Top App Uses**, **Hourly Screen-Time Charts**, **30-Day Usage History**, and tap the **Report** icon in the top bar for **device-specific reports**.
 - Open **Blocked App Matrix / App Rules** to see every installed app and set:
   - **Always Block**
@@ -105,5 +105,5 @@ You can configure it in two ways:
 
 - **Security Locks**: Turn on **Uninstall Protection** (protects Famalth ONE and Play Store across OEM installers without false prompts on other apps), **Power-Off Lock**, **Location Lock**, and **Install Approval** (with a toggle for Settings/File Manager protection).
 - **Draw Safe Zones for Child**: Create Home/School zones and get instant entry/exit alerts.
-- **Child Alerts & Reports**: Linked parents automatically receive **SOS**, **Medicine**, and **Travel Info** alerts from their child, plus major-event notifications.
+- **Child Alerts & Unified Notifications Feed**: Linked parents automatically receive **SOS**, **Medicine**, **Safe Zone**, and **Travel Info** alerts from their child inside a **unified notifications feed**.
 - **Check DNS Summary & Reports**: See which websites your child visited or tried to open when blocked, and manage **Website Rules**.
