@@ -41,7 +41,7 @@ flowchart LR
 
 | Tab | What Is Inside |
 | :--- | :--- |
-| **Home** | Permission and service status banners, **Emergency SOS** button, **Ask AI** button, **Medicines** (log pills taken), Location Lock status, and **Link to Parent QR**. |
+| **Home** | Permission and service status banners, **Emergency SOS** button, **Ask AI** button, **Notifications**, **Medicines** (log pills taken), Location Lock status, and **Link to Parent QR**. |
 | **Location** | Shows whether location sharing and Safe Zones are active. |
 | **Activity** | Shows which apps have time limits or are blocked, plus blocked websites set by the Parent. |
 | **Profile** | Shows the **Link to Parent** QR/token screen, **Child Medicine History**, and PIN-protected settings. |

@@ -105,5 +105,5 @@ You can configure it in two ways:
 
 - **Security Locks**: Turn on **Uninstall Protection** (protects Famalth ONE and Play Store across OEM installers without false prompts on other apps), **Power-Off Lock**, **Location Lock**, and **Install Approval** (with a toggle for Settings/File Manager protection).
 - **Draw Safe Zones for Child**: Create Home/School zones and get instant entry/exit alerts.
-- **Child Alerts & Unified Notifications Feed**: Linked parents automatically receive **SOS**, **Medicine**, **Safe Zone**, and **Travel Info** alerts from their child inside a **unified notifications feed**.
+- **Child Alerts, Event Logs & Unified Notifications Feed**: Linked parents automatically receive **SOS**, **Medicine**, **Safe Zone**, and **Travel Info** alerts from their child inside a **unified notifications feed** with clean Parent and Windows event logs.
 - **Check DNS Summary & Reports**: See which websites your child visited or tried to open when blocked, and manage **Website Rules**.
