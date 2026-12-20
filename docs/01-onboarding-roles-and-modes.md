@@ -28,6 +28,19 @@ flowchart TD
 
 ---
 
+## Supported Devices
+
+| Device / Platform | Minimum Requirement | Supported Modes |
+| :--- | :--- | :--- |
+| **Android Phones** | Android 7.0 or newer (64-bit) | Parent, Child, Self |
+| **Android Tablets** | Android 7.0 or newer (64-bit) | Parent, Child, Self (Adaptive Tablet layout) |
+| **Chromebooks (ChromeOS)** | ChromeOS with Android app support | Parent, Child, Self (Adaptive ChromeOS layout) |
+| **Android XR** | Android XR devices | Parent, Child, Self (Adaptive XR layout) |
+| **Android Auto** | Compatible car display + Android phone | In-car SOS Companion |
+| **Windows PCs & Laptops** | Windows 10 / 11 (64-bit) | Linked Child PC or Standalone Local Controls |
+
+---
+
 ## 1. Installing on Android vs Windows
 
 ### On Android (Phones, Tablets, ChromeOS & XR)
