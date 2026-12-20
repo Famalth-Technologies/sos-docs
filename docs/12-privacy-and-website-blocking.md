@@ -38,7 +38,7 @@ flowchart TD
 
 | Control | What It Does |
 | :--- | :--- |
-| **Blocked Domains** | Add any website or tracker domain to block it on your phone. Tap any domain in the live list to block or unblock it (unblocking requires Parent PIN in Child Mode). |
+| **Blocked Domains** | Add any website or tracker domain to block it on your phone. Tap any domain in the live list to block or unblock it (unblocking requires Parent PIN in Child Mode). *Note: Essential SOS & Famalth service domains always stay allowed so emergency alerts never break.* |
 | **Split Tunneling (Bypass)** | Pick trusted apps (such as banking or work apps) that should skip the Privacy Monitor and connect directly. |
 | **Block All Traffic** | Immediately blocks **all** internet connections on the device. A red banner appears at the top while active. |
 | **Unblock All Traffic** | Clears the block rules and restores normal internet access (requires Parent PIN in Child Mode). |

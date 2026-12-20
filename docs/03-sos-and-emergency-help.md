@@ -97,5 +97,8 @@ Open **Self Safety** -> **Emergency Settings** (or **Manage Features**) to contr
 3. When time runs out, the phone rings and asks **"Are you safe?"**.
 4. Tap **I'm Safe** to cancel. If you do not respond, an automatic SOS alert goes out.
 
+### Android Auto (Car Display)
+- When connected to **Android Auto**, open the **Famalth ONE** companion on your car display for safe, quick SOS access while driving.
+
 ### Fake Call
 - Open **Fake Call**, pick a caller name and delay, and your phone will ring like a real incoming call so you can safely leave an uncomfortable situation.

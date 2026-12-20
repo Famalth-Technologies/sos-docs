@@ -30,8 +30,8 @@ flowchart TD
 
 ## 1. Installing on Android vs Windows
 
-### On Android
-1. Install **Famalth ONE** on your phone.
+### On Android (Phones, Tablets, ChromeOS & XR)
+1. Install **Famalth ONE** on your Android phone, **Tablet, ChromeOS, or XR** device (the layout adapts automatically to your screen size).
 2. Open the app and read the short welcome cards.
 3. Choose **Parent Device**, **Child Device**, or **Self Mode**.
 

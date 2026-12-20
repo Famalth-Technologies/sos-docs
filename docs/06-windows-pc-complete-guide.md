@@ -42,8 +42,8 @@ When you open the Windows installer:
 ## 2. Pairing Your Windows PC to Your Android Parent Phone
 
 1. Open **Famalth ONE** on the Windows PC.
-2. Click **Pair with Parent** to show the QR code.
-3. On your **Android Parent Phone**, tap **Add Device** and scan the QR code on the computer screen.
+2. Click **Pair with Parent** to show the QR code and pairing code.
+3. On your **Android Parent Phone**, tap **Add Device** and either **scan the QR code** on the computer screen or use **Manual Pairing** by typing the pairing code.
 4. Your Windows PC immediately confirms the link and appears in your Android Parent Home dashboard!
 5. You can repeat this on **multiple Windows PCs** in your home—each PC tracks its own usage and rules separately.
 
@@ -62,6 +62,7 @@ From your **Android Parent Phone** (selecting the Windows PC) or locally with th
 - **Website Rules & Install Audit**: Block unsafe websites and audit newly installed PC programs.
 - **Remote Location**: Request the Windows PC's location from the Android Parent phone *(requires **Location services** and **Allow desktop apps to access location** turned ON in Windows Settings)*.
 - **Manage Linked Windows Devices**: Set a PC as **Primary Child**, **Unlink from Windows PC**, or **Remove saved link**.
+- **Windows Update Dialog & Auto-Check Toggle**: On Windows startup, if a newer version is available, an update dialog appears with a direct download link (you can turn update checks ON/OFF in settings).
 
 ---
 
