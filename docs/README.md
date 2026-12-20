@@ -12,6 +12,19 @@ Welcome to the complete **0-to-100 User Guide** for **Famalth ONE** on **Android
 
 ---
 
+## Supported Devices
+
+| Device / Platform | Requirements | What Works |
+| :--- | :--- | :--- |
+| **Android Phones** | Android 7.0 or newer (64-bit) | Full **Parent**, **Child**, and **Self** modes (SOS, Health, Location, Family Controls, Privacy, AI). |
+| **Android Tablets** | Android 7.0 or newer (64-bit) | Adaptive large-screen layout for **Parent**, **Child**, and **Self** modes. |
+| **Chromebooks (ChromeOS)** | ChromeOS with Android app support | Adaptive desktop-friendly layout for **Parent**, **Child**, and **Self** modes. |
+| **Android XR** | Android XR devices | Adaptive layout for **Parent**, **Child**, and **Self** modes. |
+| **Android Auto** | Compatible car display + Android phone | In-car **SOS Companion** for quick emergency help while driving. |
+| **Windows PCs & Laptops** | Windows 10 or Windows 11 (64-bit) | **Windows Child** (paired with Android Parent) or **Standalone** local screen-time, app/website blocking, downtime, and uninstall PIN protection. |
+
+---
+
 ## Quick Start: Pick Your Role
 
 ```mermaid

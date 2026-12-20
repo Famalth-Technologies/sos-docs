@@ -42,8 +42,8 @@ When you open the Windows installer:
 ## 2. Pairing Your Windows PC to Your Android Parent Phone
 
 1. Open **Famalth ONE** on the Windows PC.
-2. Click **Pair with Parent** to show the QR code.
-3. On your **Android Parent Phone**, tap **Add Device** and scan the QR code on the computer screen.
+2. Click **Pair with Parent** to show the QR code and pairing code.
+3. On your **Android Parent Phone**, tap **Add Device** and either **scan the QR code** on the computer screen or use **Manual Pairing** by typing the pairing code.
 4. Your Windows PC immediately confirms the link and appears in your Android Parent Home dashboard!
 5. You can repeat this on **multiple Windows PCs** in your home—each PC tracks its own usage and rules separately.
 
@@ -52,7 +52,7 @@ When you open the Windows installer:
 ## 3. What You Can Control on Windows
 
 From your **Android Parent Phone** (selecting the Windows PC) or locally with the **Parent PIN**:
-- **Top Daily Screen Time Banner & Top 5 Categories**: Shows a live progress bar at the top of the Windows app along with **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) in a **2-column Windows layout**, unified app cards, live category toggle refresh, and live **Online/Offline status**.
+- **Top Daily Screen Time Banner, Interactive Key Metrics & Top 5 Categories**: Shows a live progress bar at the top of the Windows app, **interactive Key Metrics cards**, and **Top 5 Category Usage** (**Games**, **Social**, **Media**, **Communication**, and **Other**) in a **2-column Windows layout** with **category/Windows filter chips**, a single action icon on PC app cards, realtime Essential updates, and live **Online/Offline status**.
 - **Windows Child View & AppBar Report Icon**: Children on Windows see their screen time, active rules, and a **Report** button in the top bar for device-specific reports.
 - **Screen Time (Last 30 Days) & Daily App Activity**: View daily and 30-day PC usage charts in hours.
 - **App Activity, Limits & Essential Toggle**: Search any Windows app, set it to **Allow**, **Block**, **Daily time limit**, or **Allowed schedule**, and **toggle Essential ON/OFF** so chosen must-have programs stay accessible during downtime or pauses.
@@ -62,6 +62,7 @@ From your **Android Parent Phone** (selecting the Windows PC) or locally with th
 - **Website Rules & Install Audit**: Block unsafe websites and audit newly installed PC programs.
 - **Remote Location**: Request the Windows PC's location from the Android Parent phone *(requires **Location services** and **Allow desktop apps to access location** turned ON in Windows Settings)*.
 - **Manage Linked Windows Devices**: Set a PC as **Primary Child**, **Unlink from Windows PC**, or **Remove saved link**.
+- **Windows Update Dialog & Auto-Check Toggle**: On Windows startup, if a newer version is available, an update dialog appears with a direct download link (you can turn update checks ON/OFF in settings).
 
 ---
 
@@ -69,3 +70,11 @@ From your **Android Parent Phone** (selecting the Windows PC) or locally with th
 
 - If someone tries to uninstall or close **Famalth ONE** on Windows without permission, a **Windows Uninstall PIN Dialog** pops up.
 - Only someone who knows the **Parent PIN (4–20 characters)** (or temporary 6-digit Authenticator code) can approve the uninstall—and the PIN check works **even when the Windows PC is offline**.
+
+---
+
+## 5. Troubleshooting: "Parent dashboard locked — The Windows service is unavailable"
+
+If you see **"Parent dashboard locked — The Windows service is unavailable"** when opening Famalth ONE on Windows:
+1. Wait a few seconds after Windows startup for the background service to start, then click the **Refresh** icon at the top right.
+2. If it still appears, restart your Windows PC or re-run the **Famalth ONE** installer as **Administrator** so the background service is registered and running properly.

@@ -28,8 +28,8 @@ flowchart TD
 
 ## 1. Track Myself, Share With Family & Private Tokens
 
-### Track Myself & Location History
-- Open **Tracking** -> **Location History** to view your own saved routes, timestamps, and places visited.
+### Track Myself & Daily Location History
+- Open **Tracking** -> **Location History** to view your **daily location history**, saved routes, timestamps, and places visited.
 - **Block Tracking Temporarily (1 Hour)**: In Emergency Settings, you can pause your location sharing for 1 hour whenever you want a temporary break.
 
 ### Share With Family or Anyone (Get Token / QR)
@@ -53,7 +53,7 @@ flowchart TD
    - Search an address or tap directly on the map.
    - Drag or adjust the **Radius Slider** (for example, 150 meters to 1,000 meters) to draw the circle around *Home*, *School*, or *Office*.
 4. Type a **Zone Name** and tap **Save**.
-5. **How It Syncs With Child**: In Parent Mode, saving a Safe Zone automatically sends it to your linked child's phone. Whenever your child enters or leaves that circle, you get an instant **Safe Zone Alert** notification.
+5. **How It Syncs With Child & Battery-Saving Check Interval**: In Parent Mode, saving a Safe Zone automatically sends it to your linked child's phone. You can choose a **15-minute** battery-saving check interval or a **5-minute** more frequent check (which uses slightly more battery) to get **Safe Zone Alert** notifications when entering or leaving.
 
 ---
 
